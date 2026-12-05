@@ -4,4 +4,6 @@ Dirección de App: https://pucesd-inventario-educacion.page.gd/inventario_educac
 
 Miembros: Cristian Lamar. 
 
+Herramientas usadas: Wampserver (phpMyAdmin) 
+                     Sublime Text (para código en PHP)
 
