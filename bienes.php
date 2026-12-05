@@ -65,7 +65,7 @@ $bienes = $pdo->query($sqlBienes)->fetchAll();
     <header class="topbar">
         <div>
             <h1>Inventario Educación</h1>
-            <p>Registro y consulta de bienes (<code>tbl_bienes</code>)</p>
+            <p>Registro y consulta de bienes</p>
         </div>
         <nav class="nav-links">
             <a href="propietarios.php">Propietarios</a>
