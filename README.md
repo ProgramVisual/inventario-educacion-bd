@@ -2,3 +2,6 @@
 
 Dirección de App: https://pucesd-inventario-educacion.page.gd/inventario_educacion_app/bienes.php
 
+Miembros: Cristian Lamar. 
+
+
