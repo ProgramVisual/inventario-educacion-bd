@@ -55,7 +55,7 @@ $propietarios = $pdo->query("SELECT * FROM tbl_propietario_educacion ORDER BY id
     <header class="topbar">
         <div>
             <h1>Inventario Educación</h1>
-            <p>Gestión de propietarios asignados (<code>tbl_propietario_educacion</code>)</p>
+            <p>Gestión de propietarios asignados</p>
         </div>
         <nav class="nav-links">
             <a href="propietarios.php" class="active">Propietarios</a>
