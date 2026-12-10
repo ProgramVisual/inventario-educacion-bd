@@ -1,8 +1,8 @@
 <?php
-$host = 'sql310.infinityfree.com';
-$dbname = 'if0_43621060_inventario_educacion';
-$username = 'if0_43621060';
-$password = 'SDTSA20262027'; // Cambia esto si tu MySQL tiene contraseña
+$host = '';
+$dbname = '';
+$username = '';
+$password = ''; // Cambia esto si tu MySQL tiene contraseña
 
 $dsn = "mysql:host=$host;dbname=$dbname;charset=utf8mb4";
 
