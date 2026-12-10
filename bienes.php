@@ -1,4 +1,9 @@
 <?php
+session_start();
+if (!isset($_SESSION['usuario'])) {
+    header("Location: index.php");
+    exit;
+}
 require_once 'conexion.php';
 
 $mensaje = '';
@@ -68,6 +73,7 @@ $bienes = $pdo->query($sqlBienes)->fetchAll();
             <p>Registro y consulta de bienes</p>
         </div>
         <nav class="nav-links">
+            <a href="dashboard.php" class="btn-back">← Dashboard</a>
             <a href="propietarios.php">Propietarios</a>
             <a href="bienes.php" class="active">Bienes</a>
         </nav>

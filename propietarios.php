@@ -1,4 +1,9 @@
 <?php
+session_start();
+if (!isset($_SESSION['usuario'])) {
+    header("Location: index.php");
+    exit;
+}
 require_once 'conexion.php';
 
 $mensaje = '';
@@ -58,6 +63,7 @@ $propietarios = $pdo->query("SELECT * FROM tbl_propietario_educacion ORDER BY id
             <p>Gestión de propietarios asignados</p>
         </div>
         <nav class="nav-links">
+            <a href="dashboard.php" class="btn-back">← Dashboard</a>
             <a href="propietarios.php" class="active">Propietarios</a>
             <a href="bienes.php">Bienes</a>
         </nav>
